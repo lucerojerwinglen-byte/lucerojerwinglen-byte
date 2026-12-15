@@ -11,7 +11,7 @@ By day I'm a Workday Transactions Analyst at Sagility. I also built the internal
 - **[Tambi](https://tambiapp.vercel.app)**: an installable app that gathers items from Shopee, Lazada and TikTok Shop into one shopping plan (Next.js, Supabase).
 - **[Lovewin](https://lovewin.ottie.workers.dev)**: end-to-end-encrypted digital gifts for long-distance couples (SvelteKit, Cloudflare Workers).
 - **[Pet Flap](https://github.com/lucerojerwinglen-byte/pet-flap)**: a one-tap flying game where the character is a photo of your pet.
-- **[This portfolio](https://github.com/lucerojerwinglen-byte/jerwin-lucero-portfolio)**: Next.js, tested in CI, every decision written down.
+- **[This portfolio](https://www.jerwinlucero.com)**: Next.js, tested in CI, every decision written down.
 
 ## Tools I use
 
